@@ -23,7 +23,7 @@ app.use(express.json());
 // Developer team details (replace placeholder names with real team members).
 const developers = [
     { first_name: 'Daniel', last_name: 'Vasserman' },
-    { first_name: 'Daniel', last_name: 'Shalgunov' }
+    { first_name: 'Daniel', last_name: 'Shelgunov' }
 ];
 
 /*
